@@ -1,4 +1,4 @@
-const CACHE_NAME = 'arcade-maint-v301';
+const CACHE_NAME = 'arcade-maint-v302';
 const OFFLINE_URL = '/offline.html';
 
 // Assets to cache immediately on install
